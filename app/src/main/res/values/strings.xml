@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AutoSetPort</string>
+    <string name="port_config_title">Auto Set Port</string>
+    <string name="port_label">Port Number</string>
+    <string name="port_error">Please enter a valid port number (1025-65535)</string>
+    <string name="apply_button">Apply Port Setting</string>
+    <string name="app_description">This app will automatically set the ADB port on device boot.</string>
+    <string name="root_warning">Note: This app requires root access to function properly.</string>
+    <string name="port_set_success">Port set to %1$s</string>
+    <string name="ip_address_label">本机IP地址:</string>
+    <string name="ip_address_unknown">未知</string>
+    <string name="connection_info">连接信息</string>
+</resources>
